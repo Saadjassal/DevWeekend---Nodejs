@@ -15,7 +15,7 @@ A simple URL shortener built with Node.js, Express, and MongoDB.
 
 ```
 git clone https://github.com/Saadjassal/DevWeekend---Nodejs.git
-cd url-shortener
+cd "DevWeekend---Nodejs/URL Shortener"
 ```
 
 ### 2. Install dependencies
